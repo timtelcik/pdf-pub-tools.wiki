@@ -1,6 +1,10 @@
 # <a name="Overview"></a>Overview
 
-This project contains a collection of PDF publishing tools and helpers :
+This project contains a collection of PDF publishing tools.
+
+The tool suite is initially intended to create a PDF book from OpenOffice documents (odt,odp) and/or PDF docs (pdf) and assemble into a PDF book with an optional table of contents (TOC) page and in-line TOC data.
+
+The tool set includes:
 
 *   Book Publisher
 *   PDF Book Builder
