@@ -11,7 +11,7 @@ The tool set includes:
 *   Open Office Doc Converter
 *   Open Office Report Builder
 
-See [[GettingStarted]], [[Usage][ and [[References]].
+See [[GettingStarted]], [[Usage]] and [[References]].
 
 ## <a name="PDF_Publishing_Tools"></a>PDF Publishing Tools
 
