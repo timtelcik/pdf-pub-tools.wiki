@@ -1,8 +1,7 @@
 # Dependencies #
 
-This project depends upon 3 key third-party libraries:
+This project depends upon the following third-party libraries:
 
-**iText - http://itextpdf.com/**
-
-**JODRepots - http://jodreports.sourceforge.net/**
+* [iText](http://itextpdf.com/)
+* [JODReports](http://jodreports.sourceforge.net/)
 
