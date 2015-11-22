@@ -10,7 +10,7 @@
 eg.
 
 ```
-% cd $HOME/work/project/pdf-pub-tools/trunk
+% cd $HOME/work/project/pdf-pub-tools/master
 % ant clean deploy
 ```
 
