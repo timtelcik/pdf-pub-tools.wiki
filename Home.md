@@ -50,15 +50,3 @@ The JODConverter library provides an interface to Open Office for converting bet
 # <a name="License"></a>License
 
 This project is licensed according to the [GNU General Public License](http://www.gnu.org/copyleft/gpl.html) at [http://www.gnu.org/copyleft/gpl.html](http://www.gnu.org/copyleft/gpl.html).
-
-# Background
-
-The pdf-pub-tools project was migrated from Google Code 
-
-[https://code.google.com/p/pdf-pub-tools/]
-
-to GitHub
-
-[https://github.com/timtelcik](https://github.com/timtelcik)
-
-due to the pending shutdown of Google Code as per this [announcement](http://google-opensource.blogspot.com.au/2015/03/farewell-to-google-code.html%7C).
