@@ -1,4 +1,4 @@
-# Background
+# Migration
 
 The pdf-pub-tools project was migrated from Google Code 
 
