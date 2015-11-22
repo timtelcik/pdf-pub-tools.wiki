@@ -11,7 +11,7 @@ The tool set includes:
 *   Open Office Doc Converter
 *   Open Office Report Builder
 
-See [GettingStarted](https://code.google.com/p/pdf-pub-tools/wiki/GettingStarted), [Usage](https://code.google.com/p/pdf-pub-tools/wiki/Usage) and [References](https://code.google.com/p/pdf-pub-tools/wiki/References).
+See [[GettingStarted]], [[Usage][ and [[References]].
 
 ## <a name="PDF_Publishing_Tools"></a>PDF Publishing Tools
 
@@ -38,15 +38,12 @@ To build the tools, you will require JDK 1.5+.
 To run the tools, you will required JRE 1.5+. This project depends upon several key third-party libraries, including:
 
 *   [JODConverter](http://code.google.com/p/jodconverter/)
-
 *   [JODReports](http://jodreports.sourceforge.net/)
-
 *   [iText](http://itextpdf.com/)
 
 The Book Publisher is dependent at runtime upon Open Office running in "headless" mode (i.e. without a GUI). For more details on running in "headless" mode , see these links:
 
 *   [Open Office](http://www.openoffice.org/)
-
 *   [Using Open Office headless](http://www.oooforum.org/forum/viewtopic.phtml?t=11890)
 
 The JODConverter library provides an interface to Open Office for converting between document formats (i.e. ODT or ODP to PDF).
