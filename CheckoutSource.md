@@ -4,7 +4,7 @@
 
 eg.
 ```
-% md -p $HOME/work/project/pdf-pub-tools/trunk
-% cd $HOME/work/project/pdf-pub-tools/trunk
-% svn  checkout  https://pdf-pub-tools.googlecode.com/svn/trunk/pdf-pub-tools .
+% md -p $HOME/work/project/pdf-pub-tools/master
+% cd $HOME/work/project/pdf-pub-tools/master
+% git clone https://github.com/timtelcik/pdf-pub-tools.git
 ```
