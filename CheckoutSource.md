@@ -1,8 +1,9 @@
 # Checkout Source #
 
-## Checkout source from master branch
+## pdf-pub-tools master branch
 
-eg.
+e.g.
+
 ```
 % md -p $HOME/work/project/pdf-pub-tools/master
 % cd $HOME/work/project/pdf-pub-tools/master
