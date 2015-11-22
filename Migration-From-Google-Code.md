@@ -2,7 +2,7 @@
 
 The pdf-pub-tools project was migrated from Google Code 
 
-[https://code.google.com/p/pdf-pub-tools/]
+[https://code.google.com/p/pdf-pub-tools/](https://code.google.com/p/pdf-pub-tools/)
 
 to GitHub
 
