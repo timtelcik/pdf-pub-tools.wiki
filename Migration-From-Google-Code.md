@@ -8,4 +8,4 @@ to GitHub
 
 [https://github.com/timtelcik/pdf-pub-tools/](https://github.com/timtelcik/pdf-pub-tools/)
 
-due to the pending shutdown of Google Code as per this [announcement](http://google-opensource.blogspot.com.au/2015/03/farewell-to-google-code.html%7C).
+due to the pending shutdown of Google Code as per this [announcement](https://code.google.com/p/support/wiki/ReadOnlyTransition).
