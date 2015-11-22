@@ -2,7 +2,7 @@
 
 ## Dependency ##
 
-[CheckoutSource](CheckoutSource.md).
+[[Checkout Source]]
 
 
 ## Bourne Shell CLI ##
