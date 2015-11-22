@@ -1,6 +1,6 @@
 # Checkout Source #
 
-  * Checkout source for this project using details at http://code.google.com/p/pdf-pub-tools/source/checkout
+## Checkout source from master branch
 
 eg.
 ```
